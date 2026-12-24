@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Open workspace folder",
+    "description": "Adds a folder button to the top bar of each session. Clicking it opens the session's workspace folder in the system file manager."
+  }
+}
